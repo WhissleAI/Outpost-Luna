@@ -406,3 +406,10 @@ picture { display: block; }
   color: var(--ink);
 }
 .hero-light .film .frame { border-color: var(--line); box-shadow: 0 24px 60px -28px rgba(18,78,63,.35); }
+
+/* Recognition badge in the hero */
+.award { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; padding: 7px 14px; border-radius: 999px;
+  background: var(--net-soft); border: 1px solid rgba(231,169,58,.45); color: var(--ink); font-size: 13.5px; line-height: 1.35; }
+.award svg { flex: none; color: var(--net); }
+.award b { font-weight: 700; }
+@media (max-width: 560px) { .award { border-radius: 14px; align-items: flex-start; } .award svg { margin-top: 2px; } }
